@@ -1,0 +1,37 @@
+<svg width="320" height="120" viewBox="0 0 320 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="ng" x1="30" y1="22" x2="54" y2="98" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#74BAFF"/>
+      <stop offset="1" stop-color="#2D8EFF"/>
+    </linearGradient>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="320" y2="120" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#08080A"/>
+      <stop offset="1" stop-color="#0D0D12"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Dark background -->
+  <rect width="320" height="120" rx="16" fill="url(#bgGrad)"/>
+
+  <!-- Subtle blue ambient glow -->
+  <ellipse cx="80" cy="60" rx="60" ry="50" fill="#2D8EFF" fill-opacity="0.06"/>
+
+  <!-- N icon mark — geometric, three clean strokes -->
+  <line x1="30" y1="22" x2="30" y2="98" stroke="url(#ng)" stroke-width="8" stroke-linecap="round"/>
+  <line x1="30" y1="22" x2="54" y2="98" stroke="url(#ng)" stroke-width="8" stroke-linecap="round"/>
+  <line x1="54" y1="22" x2="54" y2="98" stroke="url(#ng)" stroke-width="8" stroke-linecap="round"/>
+
+  <!-- "ore" wordmark completing "Nore" -->
+  <text
+    x="74"
+    y="87"
+    font-family="'Helvetica Neue', Helvetica, Arial, sans-serif"
+    font-weight="900"
+    font-size="72"
+    fill="#F0EFFF"
+    letter-spacing="-2"
+  >ore</text>
+
+  <!-- Blue accent dot -->
+  <circle cx="298" cy="88" r="5" fill="#2D8EFF"/>
+</svg>

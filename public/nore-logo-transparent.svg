@@ -1,0 +1,27 @@
+<svg width="240" height="80" viewBox="0 0 240 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="ng" x1="18" y1="12" x2="38" y2="68" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#74BAFF"/>
+      <stop offset="1" stop-color="#2D8EFF"/>
+    </linearGradient>
+  </defs>
+
+  <!-- N icon mark -->
+  <line x1="18" y1="12" x2="18" y2="68" stroke="url(#ng)" stroke-width="6" stroke-linecap="round"/>
+  <line x1="18" y1="12" x2="38" y2="68" stroke="url(#ng)" stroke-width="6" stroke-linecap="round"/>
+  <line x1="38" y1="12" x2="38" y2="68" stroke="url(#ng)" stroke-width="6" stroke-linecap="round"/>
+
+  <!-- "ore" wordmark -->
+  <text
+    x="54"
+    y="62"
+    font-family="'Helvetica Neue', Helvetica, Arial, sans-serif"
+    font-weight="900"
+    font-size="54"
+    fill="#F0EFFF"
+    letter-spacing="-1.5"
+  >ore</text>
+
+  <!-- Blue accent dot -->
+  <circle cx="226" cy="62" r="4" fill="#2D8EFF"/>
+</svg>
